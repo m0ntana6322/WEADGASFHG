@@ -1,0 +1,7 @@
+"CustomNetTables"
+{
+	"game_state"		"1"
+	"player_stats"		"1"
+	"game_options"		"1"
+	"balance_info"		"1"
+}

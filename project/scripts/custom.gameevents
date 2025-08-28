@@ -1,0 +1,37 @@
+"CustomGameEvents"
+{
+	"player_eliminated"
+	{
+		"player_id"		"short"
+		"eliminator_id"	"short"
+	}
+	
+	"spectator_joined"
+	{
+		"player_id"		"short"
+		"queue_position"	"short"
+	}
+	
+	"solo_player_killed"
+	{
+		"solo_id"		"short"
+		"killer_id"		"short"
+		"reward_gold"	"short"
+	}
+	
+	"game_stats_update"
+	{
+		"solo_kills"		"short"
+		"solo_deaths"		"short"
+		"many_kills"		"short"
+		"many_deaths"		"short"
+		"eliminated_count"	"short"
+	}
+	
+	"balance_update"
+	{
+		"solo_gold_mult"	"float"
+		"solo_exp_mult"		"float"
+		"kill_reward"		"short"
+	}
+}
